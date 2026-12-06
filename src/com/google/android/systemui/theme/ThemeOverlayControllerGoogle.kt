@@ -162,6 +162,6 @@ constructor(
     companion object {
         private const val TAG = "ThemeOverlayController"
         private const val ACTION_BOOTANIM_STYLE_CHANGED =
-            "org.evolution.intent.action.BOOTANIM_STYLE_CHANGED"
+            "org.mist.intent.action.BOOTANIM_STYLE_CHANGED"
     }
 }
